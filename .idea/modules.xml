@@ -3,8 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/LLDBookMyShow/LLDBookMyShow.iml" filepath="$PROJECT_DIR$/LLDBookMyShow/LLDBookMyShow.iml" />
-      <module fileurl="file://$PROJECT_DIR$/LLDChess/LLDChess.iml" filepath="$PROJECT_DIR$/LLDChess/LLDChess.iml" />
       <module fileurl="file://$PROJECT_DIR$/LLDElevator/LLDElevator.iml" filepath="$PROJECT_DIR$/LLDElevator/LLDElevator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LLDSnakeLadder/LLDSnakeLadder.iml" filepath="$PROJECT_DIR$/LLDSnakeLadder/LLDSnakeLadder.iml" />
       <module fileurl="file://$PROJECT_DIR$/LLDSplitwise/LLDSplitwise.iml" filepath="$PROJECT_DIR$/LLDSplitwise/LLDSplitwise.iml" />
       <module fileurl="file://$PROJECT_DIR$/MachineLLDPractice.iml" filepath="$PROJECT_DIR$/MachineLLDPractice.iml" />
     </modules>
