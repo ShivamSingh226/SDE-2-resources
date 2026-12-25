@@ -47,8 +47,8 @@ public class BalanceSheetController {
             Balance balance = entry.getValue();
             System.out.println("------------------------------------");
             System.out.println("Friend balance of user: " + entry.getKey());
-            System.out.println(" | GetBack: "+balance.getAmountGetBack());
-            System.out.println(" | owe "+balance.getAmountOwe());
+            System.out.println(" | You will get Back from him: "+balance.getAmountGetBack());
+            System.out.println(" You owe him "+balance.getAmountOwe());
         }
         System.out.println("-----------------------------------");
     }
